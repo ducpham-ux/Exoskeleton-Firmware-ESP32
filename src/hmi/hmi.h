@@ -20,6 +20,7 @@ public:
     void setLED(bool on) { digitalWrite(ledPin, on ? HIGH : LOW); }
     void triggerFeedback();
     void processLED();
+    void blinkLED(int ms);
 
 private:
     int upPin, downPin, selectPin, ledPin;

@@ -1,6 +1,5 @@
 .pio/build/esp32-c3/src/algorithm/knee_angle.cpp.o: \
  src/algorithm/knee_angle.cpp src/algorithm/knee_angle.h \
- .pio/libdeps/esp32-c3/Adafruit\ MPU6050/Adafruit_MPU6050.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Arduino.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp_arduino_version.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32-libs/esp32c3/include/freertos/FreeRTOS-Kernel/include/freertos/FreeRTOS.h \
@@ -129,15 +128,7 @@
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32-libs/esp32c3/include/esp_hw_support/include/hal/cpu_ll.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/io_pin_remap.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Arduino.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_BusIO_Register.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_GenericDevice.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_I2CDevice.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/libraries/Wire/src/Wire.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal-log.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/HardwareI2C.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_SPIDevice.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/libraries/SPI/src/SPI.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal-spi.h \
- .pio/libdeps/esp32-c3/Adafruit\ Unified\ Sensor/Adafruit_Sensor.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Print.h
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/HardwareI2C.h

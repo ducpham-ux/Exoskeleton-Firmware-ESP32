@@ -1,8 +1,8 @@
 #ifndef KNEE_ANGLE_H
 #define KNEE_ANGLE_H
 
-#include <Adafruit_MPU6050.h>
-#include <Adafruit_Sensor.h>
+#include <Arduino.h>
+#include <Wire.h>
 
 enum ExerciseMode {
     MODE_SIT_STAND,
@@ -25,8 +25,6 @@ public:
     const char* getPhaseName() const;
 
 private:
-    Adafruit_MPU6050 mpuThigh;
-    Adafruit_MPU6050 mpuCalf;
     uint8_t addrT, addrC;
 
     float thighPitch = 0, calfPitch = 0;
@@ -38,25 +36,13 @@ private:
     unsigned long lastUpdate = 0;
     const float alpha = 0.98;
 
-    // Phased State Machine for Sit-to-Stand (STS)
-    enum STSPhase {
-        STS_PHASE_SITTING,      // Angle > 80
-        STS_PHASE_LIFT_OFF,     // Angle decreasing, butt off chair
-        STS_PHASE_EXTENSION,    // Angle reaching < 15
-        STS_PHASE_STANDING      // Fully extended
-    };
+    // Phased State Machine
+    int currentPhase = 0;
 
-    // Phased State Machine for Walking
-    enum WalkingPhase {
-        WALK_PHASE_STANCE,      // Angle < 20 (Stable)
-        WALK_PHASE_PUSH_OFF,    // Angle increasing (20 -> 40)
-        WALK_PHASE_SWING,       // Angle > 50 (Peak flexion)
-        WALK_PHASE_HEEL_STRIKE  // Angle returning to < 20
-    };
+    // Manual I2C Helpers
+    bool initMPU(uint8_t addr);
+    void readMPU(uint8_t addr, int16_t &ax, int16_t &az, int16_t &gy);
 
-    int currentPhase = 0; // Generic phase tracker for display
-
-    float calculatePitch(sensors_event_t &a, sensors_event_t &g, float &prevPitch, float dt);
     void processSTS();
     void processWalking();
 };

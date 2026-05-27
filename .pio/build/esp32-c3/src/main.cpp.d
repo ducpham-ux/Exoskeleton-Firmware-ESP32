@@ -131,17 +131,12 @@
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal-log.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/HardwareI2C.h \
- src/algorithm/knee_angle.h \
- .pio/libdeps/esp32-c3/Adafruit\ MPU6050/Adafruit_MPU6050.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_BusIO_Register.h \
- .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_GenericDevice.h \
+ src/algorithm/knee_angle.h src/hmi/hmi.h src/display/display_manager.h \
+ .pio/libdeps/esp32-c3/Adafruit\ SSD1306/Adafruit_SSD1306.h \
+ .pio/libdeps/esp32-c3/Adafruit\ GFX\ Library/Adafruit_GFX.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Print.h \
+ .pio/libdeps/esp32-c3/Adafruit\ GFX\ Library/gfxfont.h \
  .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_I2CDevice.h \
  .pio/libdeps/esp32-c3/Adafruit\ BusIO/Adafruit_SPIDevice.h \
  C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/libraries/SPI/src/SPI.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal-spi.h \
- .pio/libdeps/esp32-c3/Adafruit\ Unified\ Sensor/Adafruit_Sensor.h \
- C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Print.h \
- src/hmi/hmi.h src/display/display_manager.h \
- .pio/libdeps/esp32-c3/Adafruit\ SSD1306/Adafruit_SSD1306.h \
- .pio/libdeps/esp32-c3/Adafruit\ GFX\ Library/Adafruit_GFX.h \
- .pio/libdeps/esp32-c3/Adafruit\ GFX\ Library/gfxfont.h
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/esp32-hal-spi.h
