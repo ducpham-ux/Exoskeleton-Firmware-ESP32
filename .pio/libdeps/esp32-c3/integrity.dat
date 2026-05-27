@@ -1,0 +1,7 @@
+adafruit/Adafruit GFX Library
+adafruit/Adafruit MPU6050
+adafruit/Adafruit Unified Sensor
+adafruit/Adafruit SSD1306
+SPI
+Wire
+LittleFS

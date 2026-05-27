@@ -1,0 +1,5 @@
+SPI
+adafruit/Adafruit SSD1306
+adafruit/Adafruit GFX Library
+Wire
+adafruit/Adafruit MPU6050

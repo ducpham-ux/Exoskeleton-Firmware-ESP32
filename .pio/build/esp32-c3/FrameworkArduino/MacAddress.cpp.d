@@ -1,0 +1,9 @@
+.pio/build/esp32-c3/FrameworkArduino/MacAddress.cpp.o: \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/MacAddress.cpp \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/MacAddress.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/WString.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/pgmspace.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Printable.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Print.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/WString.h \
+ C:/Users/Duc\ Pham/.platformio/packages/framework-arduinoespressif32@src-7dd98b7103bed509926a4d02dd75f518/cores/esp32/Printable.h
